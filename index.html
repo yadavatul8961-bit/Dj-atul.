@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DJ Atul | Progressive House DJ</title>
+  <meta name="description" content="Official DJ website of DJ Atul – Progressive House & Dance Music DJ" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    body { background:#0a0a0a; color:#ffffff; line-height:1.6; overflow-x:hidden; }
+
+    /* NAVBAR */
+    nav { position: fixed; top:0; width:100%; padding:15px 40px; background:rgba(0,0,0,0.85); backdrop-filter: blur(8px); display:flex; justify-content:space-between; align-items:center; z-index:1000; box-shadow:0 10px 30px rgba(0,0,0,.4); }
+    nav h3{ color:#00ffcc; letter-spacing:1px; }
+    nav a{ color:#fff; margin-left:20px; text-decoration:none; font-weight:500; }
+    nav a:hover{ color:#00ffcc; }
+
+    /* HERO */
+    header{ height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background: radial-gradient(circle at top, #111 0%, #000 60%); }
+    header h1{ font-size:4rem; letter-spacing:3px; animation: glow 2.5s infinite alternate; }
+    header span{ color:#00ffcc; }
+    header p{ margin-top:15px; font-size:1.2rem; color:#ccc; }
+    @keyframes glow{ from{ text-shadow:0 0 10px #00ffcc55; } to{ text-shadow:0 0 25px #00ffccaa; } }
+
+    /* SECTIONS */
+    section{ padding:90px 10%; }
+    .section-title{ font-size:2.6rem; margin-bottom:30px; color:#00ffcc; }
+    .about p{ max-width:720px; color:#ddd; font-size:1.05rem; }
+
+    /* MUSIC */
+    .music iframe{ width:100%; height:320px; border-radius:15px; border:none; box-shadow:0 15px 40px rgba(0,0,0,.5); }
+
+    /* YOUTUBE BUTTON */
+    .youtube-btn {
+      display:inline-block;
+      padding:12px 25px;
+      background:#FF0000;
+      color:#fff;
+      font-weight:600;
+      border-radius:8px;
+      text-decoration:none;
+      transition:0.3s;
+      margin-bottom:30px;
+    }
+    .youtube-btn:hover{ transform:scale(1.05); box-shadow:0 0 15px #FF0000; }
+
+    /* CONTACT FORM */
+    .contact p{ color:#ccc; margin-bottom:20px; }
+    form input, form textarea{ width:100%; padding:10px; margin-bottom:10px; border-radius:8px; border:none; }
+    .dj-button { padding:12px 25px; background:#00ffcc; color:#000; font-weight:600; border:none; border-radius:8px; cursor:pointer; transition: 0.3s; }
+    .dj-button:hover { background:#00e6b8; transform: scale(1.05); box-shadow: 0 0 15px #00ffcc; }
+
+    /* GALLERY / INSTAGRAM */
+    .gallery div{ background:linear-gradient(135deg,#111,#1a1a1a); height:60px; border-radius:18px; display:flex; align-items:center; justify-content:flex-start; color:#888; font-size:1.1rem; transition: transform .3s, box-shadow .3s; padding:0 15px; }
+    .gallery div:hover{ transform:translateY(-4px) scale(1.02); box-shadow:0 10px 30px rgba(0,0,0,.5); }
+
+    /* WHATSAPP BUTTON */
+    .whatsapp{ position:fixed; right:20px; bottom:20px; z-index:9999; background:#25D366; color:#000; font-weight:600; padding:14px 18px; border-radius:50px; text-decoration:none; box-shadow:0 10px 30px rgba(0,0,0,.4); }
+
+    /* FOOTER */
+    footer{ text-align:center; padding:30px; background:#000; color:#666; }
+    footer a{ color:#00ffcc; text-decoration:none; margin:0 6px; }
+    footer a:hover{ text-decoration:underline; }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      header h1{ font-size:3rem; }
+      .section-title{ font-size:2rem; }
+      .music iframe{ height:240px; }
+      .gallery div{ font-size:1rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h3>DJ <span>Atul</span></h3>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#music">Music</a>
+    <a href="#gallery">Instagram</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="home">
+  <div>
+    <h1>DJ <span>Atul</span></h1>
+    <p>Progressive House & Dance Music DJ</p>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2 class="section-title">About Me</h2>
+  <p>DJ Atul blends soft melodies with high-energy Progressive House beats, creating moments that make every crowd move and feel alive.</p>
+</section>
+
+<!-- MUSIC -->
+<section id="music" class="music">
+  <h2 class="section-title">My Music</h2>
+  <iframe src="https://www.youtube.com/embed/5vKc4_ADfJ8"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</section>
+
+<!-- YOUTUBE CHANNEL BUTTON BELOW MUSIC -->
+<section style="text-align:center; margin-top:20px;">
+  <a href="https://youtube.com/@djatulz?si=U27gNqi1kHvKBIlx" target="_blank" class="youtube-btn">Visit My YouTube Channel</a>
+</section>
+
+<!-- INSTAGRAM / GALLERY -->
+<section id="gallery">
+  <h2 class="section-title">Instagram</h2>
+  <p style="color:#ccc; margin-bottom:20px;">Follow me on Instagram for latest reels, live shows & updates.</p>
+
+  <a href="https://www.instagram.com/djatul_ind" target="_blank" style="text-decoration:none; display:flex; align-items:center; gap:10px;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" style="width:35px; height:35px;">
+    <div class="gallery">
+      <div style="color:#00ffcc; font-size:1.2rem;">@djatul_ind • Open Instagram</div>
+    </div>
+  </a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact / Booking</h2>
+  <p style="margin-bottom:20px; color:#ccc;">For bookings & collaborations, please reach out directly.</p>
+
+  <form action="#" method="post" style="max-width:600px; margin:auto;">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit" class="dj-button">Send Message</button>
+  </form>
+</section>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/919137379249" target="_blank" class="whatsapp">Message Me</a>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 DJ Atul. All rights reserved.</p>
+  <p>
+    <a href="#home">Home</a> |
+    <a href="#music">Music</a> |
+    <a href="https://www.instagram.com/djatul_ind" target="_blank">Instagram</a>
+  </p>
+</footer>
+
+</body>
+</html>
